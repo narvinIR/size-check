@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Calc — Stairs &amp; Rafters</title>
+<meta name="description" content="A feet-inch construction calculator for carpenters: stairs, rafters and decks, checked against the IRC. No ads, no subscription, no internet.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #FDFAFE;
+  --card: #FFFFFF;
+  --text: #1C1B1E;
+  --muted: #494551;
+  --accent: #EDDCF7;
+  --on-accent: #2A0D3D;
+  --line: #CAC3CF;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141218;
+    --card: #201D26;
+    --text: #E6E1E9;
+    --muted: #CBC3D2;
+    --accent: #57306E;
+    --on-accent: #F2DBFF;
+    --line: #494551;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 4vh 5vw 8vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 44rem; margin: 0 auto; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 .3em; letter-spacing: -.02em; }
+h2 { font-size: 1.25rem; margin: 2.2em 0 .6em; }
+.lead {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem;
+  font-size: 1.05rem;
+}
+.date { color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { text-align: left; padding: .7rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { width: 42%; font-weight: 600; }
+a { color: inherit; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+.switch { display: inline-block; margin-bottom: 1.5rem; padding: .4rem .9rem; border-radius: 999px;
+          background: var(--accent); color: var(--on-accent); text-decoration: none; font-size: .9rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Size Check</h1>
+<p class="date">Ring, bolt, drill and shoe sizes — measured with your own screen</p>
+
+<p class="lead">
+  Put a bank card on the screen, match the frame to its edges, and the phone becomes a ruler you
+  can trust. <strong>No ads, no subscription, no internet, and not a single permission.</strong>
+</p>
+
+<h2>Calibration you can check</h2>
+<p>
+  Android does not know the physical size of its own screen — the density it reports is off by up
+  to 1.4 times on real phones. Size Check asks you instead: match the frame to a bank card, which
+  is 85.60 by 53.98 mm everywhere in the world by ISO standard. Do it two or three times and the
+  app averages your tries and shows how far apart they were.
+</p>
+<p>
+  Then it draws a bar exactly 50 mm long. Hold a real ruler against it. If it matches, everything
+  else matches — and the number is saved, so you never do this again.
+</p>
+
+<h2>What it measures</h2>
+<table>
+  <tr><th>Rings</th><td>Match the circle to the inner edge and read the size in US, UK, EU (ISO 8653), German, Russian and Japanese/Chinese systems.</td></tr>
+  <tr><th>Bolts and screws</th><td>Outer diameter plus the length of ten threads gives the pitch, and the app lists the candidates closest first — metric ISO, UNC and UNF — with the tap drill for the best match.</td></tr>
+  <tr><th>Round objects</th><td>Pipes, rods, beads and stones across the gap, with the nearest standard drill bit named.</td></tr>
+  <tr><th>Shoes</th><td>Foot length in millimetres becomes EU, UK, US men's and women's, Japanese and Chinese sizes.</td></tr>
+  <tr><th>Anything else</th><td>A ruler in millimetres or inches with fractions down the long side of the screen, with the longest possible measurement stated up front.</td></tr>
+</table>
+
+<h2>What it will not do</h2>
+<p>
+  <strong>It will not size your finger.</strong> A finger swells and shrinks through the day;
+  jewellers and jewellery forums agree it cannot be sized reliably at home. Measure a ring that
+  already fits instead — that measurement works.
+</p>
+<p>
+  It will not measure anything longer than the screen, and it says so on the screen rather than
+  after you buy.
+</p>
+
+<h2>Privacy</h2>
+<p>
+  Nothing leaves the phone: <a href="privacy.html">Privacy Policy</a> ·
+  <a href="privacy-ru.html">по-русски</a>
+</p>
+
+<footer>
+  Size Check · Kito Labs · <a href="mailto:rocket.8.fermenting@gmail.com">rocket.8.fermenting@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

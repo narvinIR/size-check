@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Calc — политика конфиденциальности</title>
+<meta name="description" content="Site Calc не собирает ничего. Всё считается на телефоне, разрешений приложение не просит вовсе, интернета у него нет.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #FDFAFE;
+  --card: #FFFFFF;
+  --text: #1C1B1E;
+  --muted: #494551;
+  --accent: #EDDCF7;
+  --on-accent: #2A0D3D;
+  --line: #CAC3CF;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141218;
+    --card: #201D26;
+    --text: #E6E1E9;
+    --muted: #CBC3D2;
+    --accent: #57306E;
+    --on-accent: #F2DBFF;
+    --line: #494551;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 4vh 5vw 8vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 44rem; margin: 0 auto; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 .3em; letter-spacing: -.02em; }
+h2 { font-size: 1.25rem; margin: 2.2em 0 .6em; }
+.lead {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem;
+  font-size: 1.05rem;
+}
+.date { color: var(--muted); font-size: .95rem; margin: 0 0 2rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { text-align: left; padding: .7rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { width: 42%; font-weight: 600; }
+a { color: inherit; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+.switch { display: inline-block; margin-bottom: 1.5rem; padding: .4rem .9rem; border-radius: 999px;
+          background: var(--accent); color: var(--on-accent); text-decoration: none; font-size: .9rem; }
+ul { padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<a class="switch" href="privacy.html">English version</a>
+
+<h1>Size Check — политика конфиденциальности</h1>
+<p class="date">Обновлено: 24 августа 2026</p>
+
+<p class="lead">
+  <strong>Size Check не собирает ничего.</strong> Ни аккаунта, ни регистрации, ни почты, ни
+  местоположения, ни аналитики. Приложение не просит <strong>ни одного разрешения</strong> и не
+  имеет доступа в интернет, поэтому измеренное вами не может покинуть телефон — ни к нам, ни к
+  кому-либо ещё.
+</p>
+
+<h2>Что делает приложение</h2>
+<p>
+  Превращает экран в линейку. Вы один раз калибруете его по банковской карте, затем меряете
+  предметы, положенные на экран, и читаете результат как размер кольца, резьбы, сверла или обуви.
+  Всё это — арифметика на вашем собственном устройстве.
+</p>
+
+<h2>Что хранится на телефоне</h2>
+<table>
+  <tr><th>Число калибровки</th><td>Сколько пикселей вашего экрана приходится на миллиметр. Хранится, чтобы не калибровать заново, лежит в приватном хранилище приложения, никуда не отправляется и удаляется вместе с приложением.</td></tr>
+  <tr><th>Единицы и доля дюйма</th><td>Две настройки, чтобы приложение открывалось таким, каким вы его оставили.</td></tr>
+  <tr><th>Сами замеры</th><td>Живут в памяти, пока приложение открыто, и исчезают при закрытии. Ни в файл, ни в журнал, ни на сервер не пишутся.</td></tr>
+</table>
+
+<h2>Что не собирается никогда</h2>
+<table>
+  <tr><th>Аккаунты, почта, телефон</th><td>Не требуются, не запрашиваются, не хранятся.</td></tr>
+  <tr><th>Местоположение</th><td>Не запрашивается вовсе: разрешения на него у приложения нет.</td></tr>
+  <tr><th>Камера, микрофон, контакты, файлы</th><td>Ни одного разрешения. Приложение меряет экраном, а не камерой.</td></tr>
+  <tr><th>Аналитика, трекеры, рекламные идентификаторы</th><td>Ничего этого нет: в приложении нет кода аналитики и рекламы.</td></tr>
+  <tr><th>Сторонние службы</th><td>Нет. Никому ничего не передаётся, потому что ничего не отправляется.</td></tr>
+  <tr><th>Продажа данных</th><td>Невозможна: ваших данных у нас нет.</td></tr>
+</table>
+
+<h2>Удаление данных</h2>
+<p>
+  На нашей стороне удалять нечего. Удаление приложения стирает калибровку и две настройки,
+  которые оно держало на телефоне.
+</p>
+
+<h2>Дети</h2>
+<p>
+  Size Check — измерительный инструмент, он не адресован детям и не собирает персональных данных
+  ни у кого, в любом возрасте.
+</p>
+
+<h2>Точность и ответственность</h2>
+<p>
+  Точность любого замера зависит от вашей калибровки, поэтому приложение рисует полосу ровно в
+  50 мм — приложите настоящую линейку, прежде чем верить остальному. Переводы размеров идут по
+  опубликованным стандартам: ISO 8653 для колец, ISO 261 и 724 и ASME B1.1 для резьбы, ISO 9407
+  для обуви, — и стандарт назван рядом с результатом.
+</p>
+<p>
+  Кое-чего приложение сознательно не делает. Оно не измеряет палец: палец меняется в течение дня
+  и дома надёжно не меряется. Оно не измерит предмет длиннее экрана и говорит об этом прямо на
+  экране. Там, где честного ответа нет, приложение так и пишет, а не выдумывает.
+</p>
+
+<h2>Изменения</h2>
+<p>
+  Если политика изменится, новая версия появится на этой странице с новой датой.
+</p>
+
+<h2>Связь</h2>
+<p>
+  Вопросы по политике: <a href="mailto:rocket.8.fermenting@gmail.com">rocket.8.fermenting@gmail.com</a>
+</p>
+
+<footer>
+  Size Check · Kito Labs
+</footer>
+
+</main>
+</body>
+</html>
